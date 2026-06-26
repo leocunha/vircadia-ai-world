@@ -2,6 +2,8 @@
 
 This document describes the architecture of our Vircadia/Babylon.js immersive learning world so that Codex (working on the marble.ai / Babylon.js scene system) can integrate with it or exchange patterns bidirectionally.
 
+> **Also see:** `lp-marble-claude-handoff.md` (Codex → Claude, marble worlds plugin design) and `xapi-claude-handoff.md` (Claude → Codex, existing xAPI implementation detail — answers the open questions at the bottom of the marble handoff). Both files live alongside this one in `C:\Users\leodc\OneDrive\Documents\CourseGen\`.
+
 ---
 
 ## 1. System overview
