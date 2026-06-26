@@ -111,7 +111,7 @@ function vircadia_xapi_proxy( WP_REST_Request $req ) {
             'name'       => $user->display_name,
             'account'    => array(
                 'homePage' => get_site_url(),
-                'name'     => (string) $user->ID,
+                'name'     => 'wp-user-' . $user->ID,
             ),
         ),
         'verb' => array(
