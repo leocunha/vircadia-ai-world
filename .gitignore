@@ -1,0 +1,5 @@
+*.glb
+*.splat
+*.spz
+node_modules/
+.DS_Store
